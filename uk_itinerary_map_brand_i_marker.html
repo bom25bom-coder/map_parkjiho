@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_45deb8c2cc109d2506037dd0333cac12 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_45deb8c2cc109d2506037dd0333cac12" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_45deb8c2cc109d2506037dd0333cac12 = L.map(
+                "map_45deb8c2cc109d2506037dd0333cac12",
+                {
+                    center: [54.0, -2.5],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 6,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_1a36cb237efb4d901d14422ef686a351 = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"http://cartodb.com/attributions\"\u003eCartoDB\u003c/a\u003e, CartoDB \u003ca href =\"http://cartodb.com/attributions\"\u003eattributions\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var feature_group_f31e16329ba61356777f07416e330471 = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_ab2f757f6787b3360cff93ed028a104f = L.marker(
+                [51.5074, -0.1278],
+                {}
+            ).addTo(feature_group_f31e16329ba61356777f07416e330471);
+        
+    
+            var icon_bd7407b0d17b28aea4f6693df6a400ff = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_ab2f757f6787b3360cff93ed028a104f.setIcon(icon_bd7407b0d17b28aea4f6693df6a400ff);
+        
+    
+        var popup_7a842d118b98d68bd25241385a653711 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fdc2ea30df1bde134462c8b6e781ff1c = $(`<div id="html_fdc2ea30df1bde134462c8b6e781ff1c" style="width: 100.0%; height: 100.0%;">Day 1: London</div>`)[0];
+            popup_7a842d118b98d68bd25241385a653711.setContent(html_fdc2ea30df1bde134462c8b6e781ff1c);
+        
+
+        marker_ab2f757f6787b3360cff93ed028a104f.bindPopup(popup_7a842d118b98d68bd25241385a653711)
+        ;
+
+        
+    
+    
+            marker_ab2f757f6787b3360cff93ed028a104f.bindTooltip(
+                `<div>
+                     Day 1: London
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_dd91dc9bc3735725015f3641413d614d = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_7cb3e79b8328a2b3126bda10703d245f = L.marker(
+                [51.5074, -0.1278],
+                {}
+            ).addTo(feature_group_dd91dc9bc3735725015f3641413d614d);
+        
+    
+            var icon_5b9372bb62c68e0a359310b6c735082b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_7cb3e79b8328a2b3126bda10703d245f.setIcon(icon_5b9372bb62c68e0a359310b6c735082b);
+        
+    
+        var popup_49afe7ca56e16af7ecf525368d1db1b0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5cf0defe215e8f79f3e5a6c271a52916 = $(`<div id="html_5cf0defe215e8f79f3e5a6c271a52916" style="width: 100.0%; height: 100.0%;">Day 2: London</div>`)[0];
+            popup_49afe7ca56e16af7ecf525368d1db1b0.setContent(html_5cf0defe215e8f79f3e5a6c271a52916);
+        
+
+        marker_7cb3e79b8328a2b3126bda10703d245f.bindPopup(popup_49afe7ca56e16af7ecf525368d1db1b0)
+        ;
+
+        
+    
+    
+            marker_7cb3e79b8328a2b3126bda10703d245f.bindTooltip(
+                `<div>
+                     Day 2: London
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_b5a4da55e44dc479095600f8cbd0375e = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_218a9fb37978d3fe1a3177a45bb363bf = L.marker(
+                [51.5074, -0.1278],
+                {}
+            ).addTo(feature_group_b5a4da55e44dc479095600f8cbd0375e);
+        
+    
+            var icon_38262d1a6f6107ec72bfee5e79c63d2d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_218a9fb37978d3fe1a3177a45bb363bf.setIcon(icon_38262d1a6f6107ec72bfee5e79c63d2d);
+        
+    
+        var popup_69f2718ae10bbaa81b7b93efaacdca3e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_34c41c3e9f2d75a93756d161a4d18a03 = $(`<div id="html_34c41c3e9f2d75a93756d161a4d18a03" style="width: 100.0%; height: 100.0%;">Day 3: London</div>`)[0];
+            popup_69f2718ae10bbaa81b7b93efaacdca3e.setContent(html_34c41c3e9f2d75a93756d161a4d18a03);
+        
+
+        marker_218a9fb37978d3fe1a3177a45bb363bf.bindPopup(popup_69f2718ae10bbaa81b7b93efaacdca3e)
+        ;
+
+        
+    
+    
+            marker_218a9fb37978d3fe1a3177a45bb363bf.bindTooltip(
+                `<div>
+                     Day 3: London
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_fbbcf696b25cae3489c77bec268c05a3 = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_b0ed9aa5f1a076859b51c17add80c43b = L.marker(
+                [51.1789, -1.8262],
+                {}
+            ).addTo(feature_group_fbbcf696b25cae3489c77bec268c05a3);
+        
+    
+            var icon_4d04db04dc0c2f5eef04215af34e59c7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_b0ed9aa5f1a076859b51c17add80c43b.setIcon(icon_4d04db04dc0c2f5eef04215af34e59c7);
+        
+    
+        var popup_1d3417a737963ea19774a66a556ade35 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a389073da52be3d477353616cd1dbbe7 = $(`<div id="html_a389073da52be3d477353616cd1dbbe7" style="width: 100.0%; height: 100.0%;">Day 4: Stonehenge</div>`)[0];
+            popup_1d3417a737963ea19774a66a556ade35.setContent(html_a389073da52be3d477353616cd1dbbe7);
+        
+
+        marker_b0ed9aa5f1a076859b51c17add80c43b.bindPopup(popup_1d3417a737963ea19774a66a556ade35)
+        ;
+
+        
+    
+    
+            marker_b0ed9aa5f1a076859b51c17add80c43b.bindTooltip(
+                `<div>
+                     Day 4: Stonehenge
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_21e4ff3bc1a101fded031dc4a6312eae = L.marker(
+                [51.833, -1.8433],
+                {}
+            ).addTo(feature_group_fbbcf696b25cae3489c77bec268c05a3);
+        
+    
+            var icon_b86f275fa5310d4f210435e8f6833440 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_21e4ff3bc1a101fded031dc4a6312eae.setIcon(icon_b86f275fa5310d4f210435e8f6833440);
+        
+    
+        var popup_fc180f7b5b0f92c0ddb6beebe0c5138a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e16c9622bd4467c7fe879e7dd0a3603b = $(`<div id="html_e16c9622bd4467c7fe879e7dd0a3603b" style="width: 100.0%; height: 100.0%;">Day 4: Cotswolds</div>`)[0];
+            popup_fc180f7b5b0f92c0ddb6beebe0c5138a.setContent(html_e16c9622bd4467c7fe879e7dd0a3603b);
+        
+
+        marker_21e4ff3bc1a101fded031dc4a6312eae.bindPopup(popup_fc180f7b5b0f92c0ddb6beebe0c5138a)
+        ;
+
+        
+    
+    
+            marker_21e4ff3bc1a101fded031dc4a6312eae.bindTooltip(
+                `<div>
+                     Day 4: Cotswolds
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_55a0bdb6948d137b1ea5b49947fdbf94 = L.marker(
+                [51.752, -1.2577],
+                {}
+            ).addTo(feature_group_fbbcf696b25cae3489c77bec268c05a3);
+        
+    
+            var icon_50a224339c961d4e313c2b73c7ee8cc7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_55a0bdb6948d137b1ea5b49947fdbf94.setIcon(icon_50a224339c961d4e313c2b73c7ee8cc7);
+        
+    
+        var popup_0efdab1e436a946868b56af0f43f2e03 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f14af7700234b05d07a97e4a60b98b34 = $(`<div id="html_f14af7700234b05d07a97e4a60b98b34" style="width: 100.0%; height: 100.0%;">Day 4: Oxford</div>`)[0];
+            popup_0efdab1e436a946868b56af0f43f2e03.setContent(html_f14af7700234b05d07a97e4a60b98b34);
+        
+
+        marker_55a0bdb6948d137b1ea5b49947fdbf94.bindPopup(popup_0efdab1e436a946868b56af0f43f2e03)
+        ;
+
+        
+    
+    
+            marker_55a0bdb6948d137b1ea5b49947fdbf94.bindTooltip(
+                `<div>
+                     Day 4: Oxford
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_79522dbb2a4e494bbaa2842684308da3 = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_554e97a525ec928f2ca8f39b775d7689 = L.marker(
+                [51.5074, -0.1278],
+                {}
+            ).addTo(feature_group_79522dbb2a4e494bbaa2842684308da3);
+        
+    
+            var icon_4d6d82bf9acfc4a8e572ebb7ce013fa8 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_554e97a525ec928f2ca8f39b775d7689.setIcon(icon_4d6d82bf9acfc4a8e572ebb7ce013fa8);
+        
+    
+        var popup_0260d4bf69bf737a41d5db995764c38a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fd567ec399429a2ad4948dbef28aeac4 = $(`<div id="html_fd567ec399429a2ad4948dbef28aeac4" style="width: 100.0%; height: 100.0%;">Day 5: London</div>`)[0];
+            popup_0260d4bf69bf737a41d5db995764c38a.setContent(html_fd567ec399429a2ad4948dbef28aeac4);
+        
+
+        marker_554e97a525ec928f2ca8f39b775d7689.bindPopup(popup_0260d4bf69bf737a41d5db995764c38a)
+        ;
+
+        
+    
+    
+            marker_554e97a525ec928f2ca8f39b775d7689.bindTooltip(
+                `<div>
+                     Day 5: London
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_3eb1482803cc1c3521821043196e5c62 = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_9035153b9fa81e75700512fd9eeb7bb8 = L.marker(
+                [51.3758, -2.3599],
+                {}
+            ).addTo(feature_group_3eb1482803cc1c3521821043196e5c62);
+        
+    
+            var icon_c6a88d79112cdc1cf3363685cf7630fc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_9035153b9fa81e75700512fd9eeb7bb8.setIcon(icon_c6a88d79112cdc1cf3363685cf7630fc);
+        
+    
+        var popup_482a6faac1bf9f0118453d84386e0874 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_264823eccb4c87865c47becaa2fdfda3 = $(`<div id="html_264823eccb4c87865c47becaa2fdfda3" style="width: 100.0%; height: 100.0%;">Day 6: Bath</div>`)[0];
+            popup_482a6faac1bf9f0118453d84386e0874.setContent(html_264823eccb4c87865c47becaa2fdfda3);
+        
+
+        marker_9035153b9fa81e75700512fd9eeb7bb8.bindPopup(popup_482a6faac1bf9f0118453d84386e0874)
+        ;
+
+        
+    
+    
+            marker_9035153b9fa81e75700512fd9eeb7bb8.bindTooltip(
+                `<div>
+                     Day 6: Bath
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_dd23fd41f5845740a76b5bb25c9f5029 = L.polyline(
+                [[51.5074, -0.1278], [51.3758, -2.3599]],
+                {"bubblingMouseEvents": true, "color": "#C9A13A", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#C9A13A", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_3eb1482803cc1c3521821043196e5c62);
+        
+    
+            var feature_group_37043f5fc2d80ec0873d1cd119233efe = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_232d59ddb5152768f24c1de782339533 = L.marker(
+                [51.5074, -0.1278],
+                {}
+            ).addTo(feature_group_37043f5fc2d80ec0873d1cd119233efe);
+        
+    
+            var icon_867fe8077f5a716c3b3b931fd69df4d3 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_232d59ddb5152768f24c1de782339533.setIcon(icon_867fe8077f5a716c3b3b931fd69df4d3);
+        
+    
+        var popup_6000ae7d95917c0c600a53fdbb000d27 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9d787792fc4999c74bb1c54d4fe37f96 = $(`<div id="html_9d787792fc4999c74bb1c54d4fe37f96" style="width: 100.0%; height: 100.0%;">Day 7: London</div>`)[0];
+            popup_6000ae7d95917c0c600a53fdbb000d27.setContent(html_9d787792fc4999c74bb1c54d4fe37f96);
+        
+
+        marker_232d59ddb5152768f24c1de782339533.bindPopup(popup_6000ae7d95917c0c600a53fdbb000d27)
+        ;
+
+        
+    
+    
+            marker_232d59ddb5152768f24c1de782339533.bindTooltip(
+                `<div>
+                     Day 7: London
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_9ccd414aef0828150b27060428d05147 = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_031bdda1705857aeb8481592f40dcb2e = L.marker(
+                [55.9533, -3.1883],
+                {}
+            ).addTo(feature_group_9ccd414aef0828150b27060428d05147);
+        
+    
+            var icon_d7c5b18cc2207c897dc171ee6b32c296 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_031bdda1705857aeb8481592f40dcb2e.setIcon(icon_d7c5b18cc2207c897dc171ee6b32c296);
+        
+    
+        var popup_833a49fbf9db512673f787128532efe3 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2a6f606f2f31f83fc41cb77a1d34d1c8 = $(`<div id="html_2a6f606f2f31f83fc41cb77a1d34d1c8" style="width: 100.0%; height: 100.0%;">Day 8: Edinburgh</div>`)[0];
+            popup_833a49fbf9db512673f787128532efe3.setContent(html_2a6f606f2f31f83fc41cb77a1d34d1c8);
+        
+
+        marker_031bdda1705857aeb8481592f40dcb2e.bindPopup(popup_833a49fbf9db512673f787128532efe3)
+        ;
+
+        
+    
+    
+            marker_031bdda1705857aeb8481592f40dcb2e.bindTooltip(
+                `<div>
+                     Day 8: Edinburgh
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_1b71aaada89ad3cc53f6909de98253dc = L.polyline(
+                [[51.5074, -0.1278], [55.9533, -3.1883]],
+                {"bubblingMouseEvents": true, "color": "#C9A13A", "dashArray": "6,6", "dashOffset": null, "fill": false, "fillColor": "#C9A13A", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_9ccd414aef0828150b27060428d05147);
+        
+    
+            var feature_group_7137d479d6cc2dd1d4b24a1f5962a7f6 = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_6b8d5be24dc13afb71cf401a03c34d48 = L.marker(
+                [55.9533, -3.1883],
+                {}
+            ).addTo(feature_group_7137d479d6cc2dd1d4b24a1f5962a7f6);
+        
+    
+            var icon_fa053065bbf8020dd3f6990fd2ec3bd1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_6b8d5be24dc13afb71cf401a03c34d48.setIcon(icon_fa053065bbf8020dd3f6990fd2ec3bd1);
+        
+    
+        var popup_02bd6d15c7367ab7ce57f305b4835db0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2d20d73c220625ce5c7f125b39e6f02d = $(`<div id="html_2d20d73c220625ce5c7f125b39e6f02d" style="width: 100.0%; height: 100.0%;">Day 9: Edinburgh</div>`)[0];
+            popup_02bd6d15c7367ab7ce57f305b4835db0.setContent(html_2d20d73c220625ce5c7f125b39e6f02d);
+        
+
+        marker_6b8d5be24dc13afb71cf401a03c34d48.bindPopup(popup_02bd6d15c7367ab7ce57f305b4835db0)
+        ;
+
+        
+    
+    
+            marker_6b8d5be24dc13afb71cf401a03c34d48.bindTooltip(
+                `<div>
+                     Day 9: Edinburgh
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var feature_group_30a37c534a933552f2557ebd574ae4c9 = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_292e9602ab8720b8be9163ae50b9844b = L.marker(
+                [56.682, -5.102],
+                {}
+            ).addTo(feature_group_30a37c534a933552f2557ebd574ae4c9);
+        
+    
+            var icon_8eb1f8e5a6877d127889977d8c8bd4cc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_292e9602ab8720b8be9163ae50b9844b.setIcon(icon_8eb1f8e5a6877d127889977d8c8bd4cc);
+        
+    
+        var popup_5c7a55b3938bdf82791b1e0e956dedcf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_087d6eff3d130405604a4008f9e737d0 = $(`<div id="html_087d6eff3d130405604a4008f9e737d0" style="width: 100.0%; height: 100.0%;">Day 10: Highlands (Glencoe)</div>`)[0];
+            popup_5c7a55b3938bdf82791b1e0e956dedcf.setContent(html_087d6eff3d130405604a4008f9e737d0);
+        
+
+        marker_292e9602ab8720b8be9163ae50b9844b.bindPopup(popup_5c7a55b3938bdf82791b1e0e956dedcf)
+        ;
+
+        
+    
+    
+            marker_292e9602ab8720b8be9163ae50b9844b.bindTooltip(
+                `<div>
+                     Day 10: Highlands (Glencoe)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var poly_line_09186e9e9f2043f65429339794bf8792 = L.polyline(
+                [[55.9533, -3.1883], [56.682, -5.102]],
+                {"bubblingMouseEvents": true, "color": "#C9A13A", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#C9A13A", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(feature_group_30a37c534a933552f2557ebd574ae4c9);
+        
+    
+            var feature_group_7ba0a399cf2f1658ed11730ace8981b8 = L.featureGroup(
+                {}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+    
+            var marker_5980ce60933f92037590ea37267ee868 = L.marker(
+                [55.9533, -3.1883],
+                {}
+            ).addTo(feature_group_7ba0a399cf2f1658ed11730ace8981b8);
+        
+    
+            var icon_b7e42f524a0dbe715f938cc2868ec752 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "darkblue", "prefix": "glyphicon"}
+            );
+            marker_5980ce60933f92037590ea37267ee868.setIcon(icon_b7e42f524a0dbe715f938cc2868ec752);
+        
+    
+        var popup_8c47f5b1a3a754d5e2314c5b24de197d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d9921e6e022593c464682c7e9f4133ff = $(`<div id="html_d9921e6e022593c464682c7e9f4133ff" style="width: 100.0%; height: 100.0%;">Day 11: Edinburgh</div>`)[0];
+            popup_8c47f5b1a3a754d5e2314c5b24de197d.setContent(html_d9921e6e022593c464682c7e9f4133ff);
+        
+
+        marker_5980ce60933f92037590ea37267ee868.bindPopup(popup_8c47f5b1a3a754d5e2314c5b24de197d)
+        ;
+
+        
+    
+    
+            marker_5980ce60933f92037590ea37267ee868.bindTooltip(
+                `<div>
+                     Day 11: Edinburgh
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var layer_control_6c7dafc50fe0ec81fa8e327f16d09646 = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_1a36cb237efb4d901d14422ef686a351,
+                },
+                overlays :  {
+                    "Day 1" : feature_group_f31e16329ba61356777f07416e330471,
+                    "Day 2" : feature_group_dd91dc9bc3735725015f3641413d614d,
+                    "Day 3" : feature_group_b5a4da55e44dc479095600f8cbd0375e,
+                    "Day 4" : feature_group_fbbcf696b25cae3489c77bec268c05a3,
+                    "Day 5" : feature_group_79522dbb2a4e494bbaa2842684308da3,
+                    "Day 6" : feature_group_3eb1482803cc1c3521821043196e5c62,
+                    "Day 7" : feature_group_37043f5fc2d80ec0873d1cd119233efe,
+                    "Day 8" : feature_group_9ccd414aef0828150b27060428d05147,
+                    "Day 9" : feature_group_7137d479d6cc2dd1d4b24a1f5962a7f6,
+                    "Day 10" : feature_group_30a37c534a933552f2557ebd574ae4c9,
+                    "Day 11" : feature_group_7ba0a399cf2f1658ed11730ace8981b8,
+                },
+            };
+            L.control.layers(
+                layer_control_6c7dafc50fe0ec81fa8e327f16d09646.base_layers,
+                layer_control_6c7dafc50fe0ec81fa8e327f16d09646.overlays,
+                {"autoZIndex": true, "collapsed": false, "position": "topright"}
+            ).addTo(map_45deb8c2cc109d2506037dd0333cac12);
+        
+</script>
+</html>
